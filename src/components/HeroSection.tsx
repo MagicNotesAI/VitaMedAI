@@ -1,4 +1,4 @@
-import { ArrowRight, Search } from 'lucide-react'
+import { ArrowRight, Search, ShieldCheck } from 'lucide-react'
 import { REQUEST_ACCESS_FORM_URL } from '@/constants/urls'
 
 export function HeroSection() {
@@ -44,6 +44,13 @@ export function HeroSection() {
               Join the Private Beta
               <ArrowRight className="w-4 h-4" />
             </a>
+          </div>
+
+          <div className="flex items-center gap-2 text-sm text-gray-600">
+            <ShieldCheck className="w-5 h-5 text-blue-600 flex-shrink-0" />
+            <span>
+              <span className="font-semibold text-gray-900">HIPAA-ready</span> · BAA available
+            </span>
           </div>
 
         </div>
