@@ -2,11 +2,6 @@ import { ArrowRight, Search } from 'lucide-react'
 import { REQUEST_ACCESS_FORM_URL } from '@/constants/urls'
 
 export function HeroSection() {
-  const avatars = [
-    'https://images.unsplash.com/photo-1758691463605-f4a3a92d6d37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwc3RhZmYlMjBwb3J0cmFpdHxlbnwxfHx8fDE3NzA2NzMyMjV8MA&ixlib=rb-4.1.0&q=80&w=1080',
-    'https://images.unsplash.com/photo-1674450371215-550d33a2d81e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoZWFsdGhjYXJlJTIwcHJvdmlkZXIlMjBoZWFkc2hvdHxlbnwxfHx8fDE3NzA2NzMyMjV8MA&ixlib=rb-4.1.0&q=80&w=1080',
-    'https://images.unsplash.com/photo-1758691461884-ff702418afde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MXx8fHwxNzcwNjY5MjgwfDA&ixlib=rb-4.1.0&q=80&w=1080',
-  ]
 
   return (
     <section className="max-w-7xl mx-auto px-8 py-20">
@@ -29,10 +24,14 @@ export function HeroSection() {
             </div>
           </h1>
 
+          <div className="text-gray-900 text-base md:text-lg font-semibold mb-3 md:mb-4 max-w-xl">
+            The AI-native clinical OS for outpatient specialty clinics
+          </div>
+
           <p className="text-gray-600 text-base md:text-lg leading-relaxed mb-6 md:mb-8 max-w-xl">
-            <span className="font-semibold text-gray-900">Introducing Vitamed AI</span>: A medical revolution to
-            streamline patient care, improve patient outcomes, and facilitate communication between patients and doctors
-            using automation and cutting edge AI technology.
+            <span className="font-semibold text-gray-900">VitaMed</span>{" "}replaces 5+ disconnected tools with one
+            platform for documentation, coding &amp; billing, scheduling, and patient communication. EHR-agnostic, no
+            migration, live in under two weeks.
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 md:gap-4 mb-8 md:mb-12">
@@ -47,24 +46,6 @@ export function HeroSection() {
             </a>
           </div>
 
-          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3">
-            <div className="flex -space-x-2">
-              {avatars.map((avatar, index) => (
-                <img
-                  key={index}
-                  src={avatar}
-                  alt={`Healthcare provider ${index + 1}`}
-                  className="w-10 h-10 rounded-full border-2 border-white object-cover"
-                />
-              ))}
-              <div className="w-10 h-10 rounded-full border-2 border-white bg-gray-100 flex items-center justify-center text-xs font-semibold text-gray-600">
-                5+
-              </div>
-            </div>
-            <div className="text-sm text-gray-600">
-              <span className="font-semibold text-gray-900">500+</span> healthcare providers joined
-            </div>
-          </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 md:gap-4 relative">
@@ -94,8 +75,8 @@ export function HeroSection() {
               />
             </div>
             <div className="text-white relative z-10 mt-auto">
-              <div className="text-lg sm:text-xl md:text-2xl font-bold leading-tight">Your Mini-EMR,</div>
-              <div className="text-lg sm:text-xl md:text-2xl font-bold leading-tight">Everywhere.</div>
+              <div className="text-lg sm:text-xl md:text-2xl font-bold leading-tight">One platform for</div>
+              <div className="text-lg sm:text-xl md:text-2xl font-bold leading-tight">the whole clinic.</div>
             </div>
           </div>
 

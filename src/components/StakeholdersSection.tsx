@@ -1,12 +1,12 @@
 import { useState } from 'react'
-import { Stethoscope, Shield, FileText, Heart, Activity, Clock } from 'lucide-react'
+import { Stethoscope, Shield, FileText, Heart, Clock } from 'lucide-react'
 
 const cliniciansFeatures = [
   {
     icon: Stethoscope,
-    title: 'Clinical Decision Support',
+    title: 'Time Back for Patients',
     description:
-      'Empowering clinicians with real-time AI insights that reduce cognitive load and enhance decision-making at the point of care.'
+      'Point-of-care notes are auto-drafted, so documentation stops eating your hours and the clinical record is captured as care happens.'
   },
   {
     icon: Shield,
@@ -22,59 +22,59 @@ const cliniciansFeatures = [
   }
 ]
 
-const patientFeatures = [
-  {
-    icon: Heart,
-    title: 'Personalized Care',
-    description:
-      'Receive tailored treatment recommendations based on your unique health profile and medical history.'
-  },
-  {
-    icon: Activity,
-    title: 'Real-Time Monitoring',
-    description:
-      'Track your health metrics and get instant insights with AI-powered analysis that keeps you informed.'
-  },
+const frontOfficeFeatures = [
   {
     icon: Clock,
-    title: 'Faster Diagnoses',
+    title: 'Scheduling & Patient Flow',
     description:
-      'Benefit from AI-assisted diagnostics that help your care team identify issues quickly and accurately.'
+      'Check-in, scheduling and patient flow connected to the chart, so the front office stops drowning in scheduling, referrals and prior-auth.'
+  },
+  {
+    icon: FileText,
+    title: 'Coding & Billing',
+    description:
+      'Code suggestions and claim scrubbing straight from the note, so revenue stops leaking through coding errors.'
+  },
+  {
+    icon: Heart,
+    title: 'Patient Communication',
+    description:
+      'Reminders, follow-ups and no-show recovery with Connect, all in the same workspace as the chart.'
   }
 ]
 
 export function StakeholdersSection() {
-  const [activeTab, setActiveTab] = useState<'clinicians' | 'patient'>('clinicians')
-  const features = activeTab === 'clinicians' ? cliniciansFeatures : patientFeatures
+  const [activeTab, setActiveTab] = useState<'physicians' | 'frontoffice'>('physicians')
+  const features = activeTab === 'physicians' ? cliniciansFeatures : frontOfficeFeatures
 
   return (
     <section className="bg-[#F7F9FC] py-24">
       <div className="max-w-7xl mx-auto px-8">
         <h2 className="text-5xl font-bold text-black mb-12 max-w-xl">
-          Designed for Every Stakeholder in Care.
+          Built for the Whole Clinic.
         </h2>
 
         <div className="flex gap-8 mb-16 border-b border-gray-400">
           <button
-            onClick={() => setActiveTab('clinicians')}
+            onClick={() => setActiveTab('physicians')}
             className={`pb-4 px-2 font-semibold text-lg transition-colors relative ${
-              activeTab === 'clinicians' ? 'text-blue-600' : 'text-gray-600 hover:text-gray-800'
+              activeTab === 'physicians' ? 'text-blue-600' : 'text-gray-600 hover:text-gray-800'
             }`}
           >
-            Clinicians
-            {activeTab === 'clinicians' && (
+            Physicians
+            {activeTab === 'physicians' && (
               <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-blue-600" />
             )}
           </button>
 
           <button
-            onClick={() => setActiveTab('patient')}
+            onClick={() => setActiveTab('frontoffice')}
             className={`pb-4 px-2 font-semibold text-lg transition-colors relative ${
-              activeTab === 'patient' ? 'text-blue-600' : 'text-gray-600 hover:text-gray-800'
+              activeTab === 'frontoffice' ? 'text-blue-600' : 'text-gray-600 hover:text-gray-800'
             }`}
           >
-            Patients
-            {activeTab === 'patient' && (
+            Front Office & Billing
+            {activeTab === 'frontoffice' && (
               <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-blue-600" />
             )}
           </button>
@@ -114,11 +114,11 @@ export function StakeholdersSection() {
 
               <img
                 src={
-                  activeTab === 'clinicians'
+                  activeTab === 'physicians'
                     ? 'https://images.unsplash.com/photo-1615177393114-bd2917a4f74a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYWxlJTIwZG9jdG9yJTIwY2xpbmljaWFuJTIwc3RldGhvc2NvcGV8ZW58MXx8fHwxNzcwNjc1ODE1fDA&ixlib=rb-4.1.0&q=80&w=1080'
                     : 'https://images.unsplash.com/photo-1765896387387-0538bc9f997e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwYXRpZW50JTIwaGVhbHRoY2FyZSUyMHdvbWFuJTIwc21pbGluZ3xlbnwxfHx8fDE3NzA2NzU4MTV8MA&ixlib=rb-4.1.0&q=80&w=1080'
                 }
-                alt={activeTab === 'clinicians' ? 'Male clinician with stethoscope' : 'Smiling patient receiving healthcare'}
+                alt={activeTab === 'physicians' ? 'Male clinician with stethoscope' : 'Patient receiving care at the clinic'}
                 className="w-full h-auto relative z-10"
               />
             </div>

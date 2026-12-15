@@ -3,19 +3,22 @@ import { motion } from 'motion/react';
 export function StatsSection() {
   const stats = [
     {
-      value: '78%',
-      label: 'decrease',
-      description: 'in clinician cognitive load',
+      value: '5K+',
+      label: 'Notes generated.',
+      description: 'In daily use at a live pilot clinic.',
+      small: false,
     },
     {
-      value: '2.5hr',
-      label: 'time saved',
-      description: 'average time per shift',
+      value: 'Physicians',
+      label: 'Less time on paperwork.',
+      description: 'Less time drafting notes and filling out order forms, so more time goes to patients.',
+      small: true,
     },
     {
-      value: '10k+',
-      label: 'notes generated',
-      description: 'clinically accurate documentation',
+      value: 'Front office',
+      label: 'Less time chasing patients.',
+      description: 'Less time chasing confirmations, forms and reports, or sorting faxes.',
+      small: true,
     },
   ];
 
@@ -32,7 +35,7 @@ export function StatsSection() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              The numbers speak for themselves
+              Time back for the whole clinic.
             </motion.h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
@@ -45,7 +48,7 @@ export function StatsSection() {
                   transition={{ duration: 0.6, delay: index * 0.15 }}
                 >
                   <div className="border-t-4 border-black pt-6">
-                    <div className="text-6xl font-bold mb-4">
+                    <div className={`${stat.small ? 'text-4xl' : 'text-6xl'} font-bold mb-4`}>
                       {stat.value}
                     </div>
                     <div className="font-semibold mb-1">

@@ -1,4 +1,7 @@
 import { HeroSection } from '../../../HeroSection';
+import { ModulesSection } from '../../../ModulesSection';
+import { TractionSection } from '../../../TractionSection';
+import { WhyVitaMedSection } from '../../../WhyVitaMedSection';
 import { LogosSection } from '../../../LogosSection';
 import { StatsSection } from '../../../StatsSection';
 import { VideoSection } from '../../../VideoSection';
@@ -11,10 +14,13 @@ export function Home() {
   return (
     <>
       <HeroSection />
+      <TractionSection />
+      <ModulesSection />
       <Footer />
       <LogosSection />
       <VideoSection />
       <StakeholdersSection />
+      <WhyVitaMedSection />
       <StatsSection />
       <TestimonialsSection />
       <BetaAccessSection />
