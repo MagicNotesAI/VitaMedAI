@@ -8,7 +8,7 @@ import norinne from '../../../../assets/norinne.png'
 const teamMembers = [
   {
     name: 'Janu Subramanian PhD',
-    role: 'CTO',
+    role: 'Chief Executive Officer',
     image: janu,
     linkedin: '#',
     bio:
@@ -16,7 +16,7 @@ const teamMembers = [
   },
   {
     name: 'Leejoe Pallickal',
-    role: 'President, CEO',
+    role: 'President & CMO',
     image: leejoe,
     linkedin: '#',
     bio:
